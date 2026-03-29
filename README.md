@@ -1,19 +1,11 @@
-# Mutation Tester
+# mutation_test
 
-Mutation testing for test suite quality evaluation
+mutation_test - Mutation testing framework for Python code.
+
+Zero-dependency, single-file Python CLI.
 
 ## Usage
 
 ```bash
-python3 mutation_test.py --help
+python3 mutation_test.py
 ```
-
-## Features
-
-- Zero dependencies (Python 3.8+ stdlib only)
-- Single file
-- CLI interface
-
-## License
-
-MIT
